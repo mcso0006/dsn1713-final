@@ -12,11 +12,11 @@
   </head>
 
   <body>
-    <header>
-      <nav>
-      <a href="#"><img src="icons/nav-logo.svg" alt="Fly Goldens logo" width="30" height="24">Fly Goldens</a>
+    <header class="wrapper">
+      <nav class="navigation">
+      <a href="#" class="nav-logo"><img src="icons/nav-logo.svg" alt="Fly Goldens logo">Fly Goldens</a>
         <div>
-          <ul>
+          <ul class="nav-links">
             <li><a href="index.html" aria-label="Link to Home page">Home</a></li>
             <li><a href="dogs.html" aria-label="Link to Dogs page">Dogs</a></li>
             <li><a href="services.html" aria-label="Link to Services page">Services</a></li>
@@ -26,14 +26,17 @@
     </header>
 
     <main>
-      <section>
-        <div>
-          <img src="images/services_hero_1920.webp" alt="Services page hero image of golden retriever">
-          <h1>Our Services</h1>
-          <h2>Need a refresh? We offer specialized Golden Retriever grooming and boarding</h2>
-          <a href="#" aria-label="Button spells Learn More. Click here to Learn More about Our Services">Learn More</a>
+      <section class="wrapper">
+        <div class="hero-dogservices">
+          <img class="services-hero" src="images/services_hero_1920.webp" alt="Services page hero image of golden retriever">
+          <div class="hero-dogservices-text">
+            <h1>Our Services</h1>
+            <h2>Need a refresh? We offer specialized Golden Retriever grooming and boarding</h2>
+            <a href="#" class="button" aria-label="Button spells Learn More. Click here to Learn More about Our Services">Learn More</a>
+          </div>  
         </div>          
       </section>
+
       <section>
         <h2>Grooming and Boarding Reviews</h2>
         <img src="icons/services-paw-icon.svg" alt="Services page paw icon">
@@ -60,33 +63,37 @@
         <img src="icons/services-paw-icon.svg" alt="Services page paw icon">    
       </section>
       
-      <section>
-        <h2>Grooming</h2>
-        <p> Shampoo + Deep conditioning 
-            De-shed 
-            Skin + Weight + Coat assessment
-            Ear Cleaning
-            Nail trim
-        </p>
-        <a href="#" aria-label="Button spells Book Now. Click here to book a grooming appointment">Book Now</a>
-        <a href="#" aria-label="Button spells Learn More. Click here to Learn More about golden retriever grooming">Learn More</a>
+      <section class="wrapper">
+        <div class="grooming">
+          <h2>Grooming</h2>
+          <p> Shampoo + Deep conditioning 
+              De-shed 
+              Skin + Weight + Coat assessment
+              Ear Cleaning
+              Nail trim
+          </p>
+          <a href="#" class="button" aria-label="Button spells Book Now. Click here to book a grooming appointment">Book Now</a>
+          <a href="#" class="button" aria-label="Button spells Learn More. Click here to Learn More about golden retriever grooming">Learn More</a>
+        </div>
         <img src="images/services_grooming.webp" alt="Services page Grooming section image one of golden retriever"></a>
       </section>
               
-      <section>
-        <h2>Boarding</h2>
-        <p> Group or individual outdoor time
-            Specialized feeding or medication administration
-            Daily pictures/videos upon request
-        </p>
-        <a href="#" aria-label="Button spells Book Now. Click here to book a boarding appointment">Book Now</a>
-        <a href="#" aria-label="Button spells Learn More. Click here to Learn More about boarding your golden retriever">Learn More</a>
+      <section class="wrapper">
+        <div class="boarding">
+          <h2>Boarding</h2>
+          <p> Group or individual outdoor time
+              Specialized feeding or medication administration
+              Daily pictures/videos upon request
+          </p>
+          <a href="#" class="button" aria-label="Button spells Book Now. Click here to book a boarding appointment">Book Now</a>
+          <a href="#" class="button" aria-label="Button spells Learn More. Click here to Learn More about boarding your golden retriever">Learn More</a>
+        </div>
         <img src="images/services_boarding.webp" alt="Services page Grooming section image one of golden retriever"></a>
       </section>
     </main>
       
-    <footer>
-     <div>
+    <footer class="wrapper">
+      <div class="footer-contacts">
         <div>
           <img src="icons/footer-email-icon.svg" width="32" alt="Email">
           <a href="mailto:email@gmail.com">email@gmail.com</a>   
@@ -97,7 +104,7 @@
         </div>
       </div>    
       
-      <div>
+      <div class="footer-socials">
         <div>
           <a href="#" aria-label="Facebook">
             <img src="icons/footer-fb-icon.svg" width="32" alt="Facebook">
@@ -118,7 +125,7 @@
             <img src="icons/footer-yt-icon.svg" width="32" alt="YouTube">
           </a>
         </div>
-      </div>          
+      </div>    
     </footer>
       
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>

@@ -1,0 +1,47 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+  --nav-footer-olive: #4d4d2c;
+  --beige: #f1eccd;
+  --light-blue: #d8e7ea;
+  --light-green: #bfbf91;
+  --light-yellow: #ead377;
+
+  --font-heading: 'puffin', serif;
+  --font-body: 'proxima nova', sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  
+  margin-top: 0;
+
+}
+
+Body {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.5;
+    color: #000000;
+}
+
+img {
+    width: 100%;
+}
+
+.wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
