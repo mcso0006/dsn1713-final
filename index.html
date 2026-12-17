@@ -9,19 +9,29 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
             
     <link rel="stylesheet" href="css/main.css">
+    
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   </head>
 
+  
   <body>
+
     <header>
-      <nav class="navbar navbar-expand-lg bg-body-tertiary">
-        <div class="container navbar">
-          <a class="navbar-brand" href="index.html"><img src="icons/nav-logo.svg" alt="Fly Goldens logo" width="100" height="auto">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container p-3">
+          <a class="navbar-brand" href="index.html"><img src="icons/nav-logo.svg" alt="Fly Goldens logo" width="125" height="auto">
           </a>
-          
+
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarnav" aria-controls="navbarnav" aira-expanded="false", aria-label="toggle navigation">
           <span class="navbar-toggler-icon"></span>
           </button>
-      
+
           <div class="collapse navbar-collapse" id="navbarnav">
             <ul class="navbar-nav ms-auto">
               <li class="nav-item"><a class="nav-link active" href="index.html" aria-label="Link to Home page">Home</a></li>
@@ -34,131 +44,156 @@
     </header>
 
     <main>
-      <section>
-        <div class="hero">
-          <img class="hero-logo" src="icons/home-hero-logo.svg" alt="Home page hero Fly Golden Retrievers logo">
-          <img class="hero-image" src="images/home_hero_1920.webp" alt="Home page hero image of a golden retriever">
-        </div>
-      </section>
-
-      <section>
-        <div class="mission">
-          <h1>Our Mission</h1>
-          <p>Our ultimate objective is to breed puppies characterized by exceptional health, temperament, conformation, and aesthetic appeal. This pursuit involves enhancing genetic diversity by thoughtfully pairing bloodlines that complement each other and align with the breed standard. The result: the finest representatives of the breed find their way into the homes and hearts of families. 
-          Every dog in our care undergoes thorough DNA testing and obtains full OFA clearances before breeding. To uphold the integrity of our breeding program, all puppies are placed under a non-breeding agreement. For those interested in show homes, kindly reach out for further details and pricing. Your journey to welcoming a remarkable Golden Retriever into your life starts with us.</p>
-          <img class="mission-image" src="images/home_our_mission.webp" alt="Home page Our Mission section image of golden retriever puppy">
+      
+      <section class="hero">
+        <div class="container-fluid p-0">
+          <div class="row g-0">
+            <div class="col-12">
+              <img class="hero-logo" src="icons/home-hero-logo.svg" alt="Home page hero Fly Golden Retrievers logo">
+              <img class="hero-image" src="images/home_hero_1920.webp" class="hero-image" alt="Dogs page hero image of golden retriever puppies">
+            </div>
+          </div>
         </div>
       </section>
       
-      <section>
-        <div class="puppies">
-          <div class="puppies-images">
+      
+      <section class="container mission my-4">
+        <div class="row g-0">
+          <div class="mission-content col-12 col-md-6">
+            <h2 class="mission-header">Our Mission</h2>
+            <p class="mission-text">Our ultimate objective is to breed puppies characterized by exceptional health, temperament, conformation, and aesthetic appeal. This pursuit involves enhancing genetic diversity by thoughtfully pairing bloodlines that complement each other and align with the breed standard. The result: the finest representatives of the breed find their way into the homes and hearts of families.
+            </p>
+            <p class="mission-text">Every dog in our care undergoes thorough DNA testing and obtains full OFA clearances before breeding. To uphold the integrity of our breeding program, all puppies are placed under a non-breeding agreement. For those interested in show homes, kindly reach out for further details and pricing. Your journey to welcoming a remarkable Golden Retriever into your life starts with us.</p>
+          </div> 
+        
+          <div class="mission-image col-12 col-md-6">
+            <img src="images/home_our_mission.webp" alt="Home page Our Mission section image of golden retriever puppy">
+          </div>
+        </div>  
+      </section>
+      
+      <section class="puppies-guardians container my-4">
+        <div class="row g-3">
+          <div class="puppies-images col-12 col-md-2">
             <img src="images/home_puppies_1.webp" alt="Home page Puppies section image one of golden retriever puppy">
             <img src="images/home_puppies_2.webp" alt="Home page Puppies section image two of golden retriever puppy">
           </div>
-          <div class="puppies-card">
-            <h1>Puppies</h1>
-            <p>At Fly Goldens, we are passionate about breeding happy and healthy Fly Golden puppies. We take pride in providing our puppies with the best care and attention. 
-            For most recent updates on litters please click the button below!</p>
-            <a href="#" aria-label="Button spells Adopt. Click here to begin ownership adoption process">Adopt</a>
+          <div class="puppies-content col-12 col-md-4">
+            <h2>Puppies</h2>
+            <p>At Fly Goldens, we are passionate about breeding happy and healthy Fly Golden puppies. We take pride in providing our puppies with the best care and attention.</p> 
+            <p>For most recent updates on litters please click the button below!</p>
+            <a href="#" class="btn" aria-label="Button spells Adopt. Click here to begin ownership adoption process">Adopt</a>
           </div>
-        </div>
         
-        <div class="guardians">
-          <div class="guardians-card">
-            <h1>Guardians</h1>
+          <div class="guardians-content col-12 col-md-4">
+            <h2>Guardians</h2>
             <p>At Fly Goldens, we offer a guardian home program. You get a well bred, inexpensive puppy or older dog, and we ensure the dog has a great home where it can still contribute to a responsible, well planned breeding program.
-            It is a win win for both parties.
-            For most recent updates on the guardians please click the button below!</p>
-            <a href="#" aria-label="Button spells Adopt. Click here to begin guardian adoption process">Adopt</a>
+            It is a win win for both parties.</p>
+            <p>For most recent updates on the guardians please click the button below!</p>
+            <a href="#" class="btn" aria-label="Button spells Adopt. Click here to begin guardian adoption process">Adopt</a>
           </div>
-          <div class="guardians-images">
+          <div class="guardians-images col-12 col-md-2">
             <img src="images/home_guardians_1.webp" alt="Home page Guardians section image one of golden retriever">
             <img src="images/home_guardians_2.webp" alt="Home page Guardians section image two of golden retriever">
           </div>
         </div>
       </section>
 
-      <section>
-        <div class="boarding-card">
-          <h1>Boarding</h1>
-          <p>We love having golden retrievers that we bred come back to us for boarding. At Fly Goldens boarding we offer group and individual outdoor time, specialized feeding and medication administration, and daily pictures upon request.</p>
-          <a href="#" aria-label="Button spells Book Now. Click here to book a boarding appointment">Book Now</a>
-          <img src="images/services_boarding.webp" alt="Home page Boarding section image one of golden retriever">
-        </div>
-        
-        <div class="grooming-card">
-          <h1>Grooming</h1>
-          <p>We love having golden retrievers that we bred come back to us for grooming. Not only is this great fun for the dog and gives you a break, but you also get the peace of mind that your dog will be well looked after in the house it was born and raised in. And the dog will be groomed to perfection with careful  attention to detail. We also carefully assess each dog here to ensure their weight, coat and skin are all healthy and on the right track.
-          </p>
-          <a href="#" aria-label="Button spells Book Now. Click here to book a grooming appointment">Book Now</a>
-          <img src="images/services_grooming.webp" alt="Home page Grooming section image one of golden retriever">
-        </div>
+      <section class="boarding-grooming container my-4">
+        <div class="row g-4">
+          <div class="col-12 col-md-6">
+            <div class="boarding-grooming-card">    
+              <img src="images/services_boarding.webp" alt="Home page Boarding section image one of golden retriever">
+              <div class="service-content">
+                <h2>Boarding</h2>
+                <p>We love having golden retrievers that we bred come back to us for boarding. At Fly Goldens boarding we offer group and individual outdoor time, specialized feeding and medication administration, and daily pictures upon request.</p>
+                <a href="#" class="btn-boarding-grooming" aria-label="Button spells Book Now. Click here to book a boarding appointment">Book Now</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <div class="boarding-grooming-card">
+              <img src="images/services_grooming.webp" alt="Home page Grooming section image one of golden retriever">
+              <div class="service-content">
+                <h2>Grooming</h2>
+                <p>We love having golden retrievers that we bred come back to us for grooming. Not only is this great fun for the dog and gives you a break, but you also get the peace of mind that your dog will be well looked after in the house it was born and raised in. And the dog will be groomed to perfection with careful  attention to detail. We also carefully assess each dog here to ensure their weight, coat and skin are all healthy and on the right track.
+                </p>
+                <a href="#" class="btn-boarding-grooming" aria-label="Button spells Book Now. Click here to book a grooming appointment">Book Now</a>
+              </div>
+            </div>  
+          </div>
+        </div>  
       </section>
       
-      <section>
-        <div class="customers">
-          <h1>Our Customers</h1>
-          <p>Every puppy at Fly Goldens goes to a loving home that suits their needs. Our puppies are loyal, obedient, friendly, well-mannered, hard working, and great with other pets and children. At Fly Goldens we ensure that the puppy you adopt is in great health and purebred.
-          Check out our previous customers reviews and the newest additions to their homes! 
-          </p>
-        </div>
-        
-        <div class="reviews">
-          <img src="icons/home-star-icon.svg" alt="Home page star rating 1">
-          <img src="icons/home-star-icon.svg" alt="Home page star rating 2">
-          <img src="icons/home-star-icon.svg" alt="Home page star rating 3">
-          <img src="icons/home-star-icon.svg" alt="Home page star rating 4">
-          <img src="icons/home-star-icon.svg" alt="Home page star rating 5">
-          <p>“Lots of thought and consideration was put into picking our puppy for our specific needs”.</p>
-          <p>-  Kelly R.</p>
-        </div>
+      <section class="customers container my-4">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-md-6">
+            <div class="customers-content">
+              <h2>Our Customers</h2>
+              <p>Every puppy at Fly Goldens goes to a loving home that suits their needs. Our puppies are loyal, obedient, friendly, well-mannered, hard working, and great with other pets and children. At Fly Goldens we ensure that the puppy you adopt is in great health and purebred.
+              Check out our previous customers reviews and the newest additions to their homes! 
+              </p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <div class="customers-review">
+              <div class="customers-stars">
+                <img src="icons/home-star-icon.svg" alt="Home page star rating 1">
+                <img src="icons/home-star-icon.svg" alt="Home page star rating 2">
+                <img src="icons/home-star-icon.svg" alt="Home page star rating 3">
+                <img src="icons/home-star-icon.svg" alt="Home page star rating 4">
+                <img src="icons/home-star-icon.svg" alt="Home page star rating 5">
+              </div>  
+              <p class="customers-quote">“Lots of thought and consideration was put into picking our puppy for our specific needs”.</p>
+              <p class="customers-name">Kelly R.</p>
+            </div>
+          </div>
+        </div>  
       </section>
       
-      <section>
-        <div class="carousel">
-          <img src="images/home_carousel_1.webp" alt="Home page carousel of golden retriver images 1">
-          <img src="images/home_carousel_2.webp" alt="Home page carousel of golden retriver images 2">
-          <img src="images/home_carousel_3.webp" alt="Home page carousel of golden retriver images 3">
-          <img src="images/home_carousel_4.webp" alt="Home page carousel of golden retriver images 4">
+      <section class="gallery container my-4">
+        <div class="row g-3">
+          <div class="col-6 col-md-3">
+            <img src="images/home_carousel_1.webp" alt="Home page carousel of golden retriver images 1">
+          </div>
+          <div class="col-6 col-md-3">
+            <img src="images/home_carousel_2.webp" alt="Home page carousel of golden retriver images 2">
+          </div>
+          <div class="col-6 col-md-3">
+            <img src="images/home_carousel_3.webp" alt="Home page carousel of golden retriver images 3">
+          </div>
+          <div class="col-6 col-md-3">
+            <img src="images/home_carousel_4.webp" alt="Home page carousel of golden retriver images 4">
+          </div>
         </div>
       </section>
     </main>
       
-    <footer>
-      <div class="footer-contacts">
-        <div>
-          <img src="icons/footer-email-icon.svg" width="32" alt="Email">
-          <a href="mailto:email@gmail.com">email@gmail.com</a>   
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-6">
+            <div>
+              <img src="icons/footer-email-icon.svg" width="32" alt="Email">
+              <a href="mailto:email@gmail.com">email@gmail.com</a>   
+            </div>
+            <div>
+              <img src="icons/footer-phone-icon.svg" width="32" alt="Phone">
+              <a href="tel:613-123-4567">613-123-4567</a>  
+            </div>
+          </div>    
+          <div class="col-12 col-md-6">
+            <div class="d-flex justify-content-end gap-3">
+              <a href="#" aria-label="Facebook"><img src="icons/footer-fb-icon.svg" width="32" alt="Facebook"></a>
+              <a href="#" aria-label="TikTok"><img src="icons/footer-tt-icon.svg" width="32" alt="TikTok"></a>
+              <a href="#" aria-label="Instagram"><img src="icons/footer-ig-icon.svg" width="32" alt="Instagram"></a>
+              <a href="#" aria-label="YouTube"><img src="icons/footer-yt-icon.svg" width="32" alt="YouTube"></a>
+            </div>
+          </div>  
         </div>
-        <div>
-          <img src="icons/footer-phone-icon.svg" width="32" alt="Phone">
-          <a href="tel:613-123-4567">613-123-4567</a>  
-        </div>
-      </div>    
-      
-      <div class="footer-socials">
-        <div>
-          <a href="#" aria-label="Facebook">
-            <img src="icons/footer-fb-icon.svg" width="32" alt="Facebook">
-          </a>
-        </div>
-        <div>
-          <a href="#" aria-label="TikTok">
-            <img src="icons/footer-tt-icon.svg" width="32" alt="TikTok">
-          </a>
-        </div>
-        <div>
-          <a href="#" aria-label="Instagram">
-            <img src="icons/footer-ig-icon.svg" width="32" alt="Instagram">
-          </a>
-        </div>
-        <div>
-          <a href="#" aria-label="YouTube">
-            <img src="icons/footer-yt-icon.svg" width="32" alt="YouTube">
-          </a>
-        </div>
-      </div>    
+      </div>  
     </footer>
       
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>

@@ -9,123 +9,155 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
             
     <link rel="stylesheet" href="css/main.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   </head>
 
   <body>
-    <header class="wrapper">
-      <nav class="navigation">
-      <a href="#" class="nav-logo"><img src="icons/nav-logo.svg" alt="Fly Goldens logo">Fly Goldens</a>
-        <div>
-          <ul class="nav-links">
-            <li><a href="index.html" aria-label="Link to Home page">Home</a></li>
-            <li><a href="dogs.html" aria-label="Link to Dogs page">Dogs</a></li>
-            <li><a href="services.html" aria-label="Link to Services page">Services</a></li>
-          </ul>
+
+    <header>
+      <nav class="navbar navbar-expand-lg">
+        <div class="container p-3">
+          <a class="navbar-brand" href="index.html"><img src="icons/nav-logo.svg" alt="Fly Goldens logo" width="125" height="auto">
+          </a>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarnav" aria-controls="navbarnav" aira-expanded="false", aria-label="toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+          </button>
+          
+          <div class="collapse navbar-collapse" id="navbarnav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link active" href="index.html" aria-label="Link to Home page">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="dogs.html" aria-label="Link to Dogs page">Dogs</a></li>  
+              <li class="nav-item"><a class="nav-link" href="services.html" aria-label="Link to Services page">Services</a></li>
+            </ul>
+          </div>    
         </div>
       </nav>
     </header>
 
     <main>
-      <section class="wrapper">
-        <div class="hero-dogservices">
-          <img class="services-hero" src="images/services_hero_1920.webp" alt="Services page hero image of golden retriever">
-          <div class="hero-dogservices-text">
-            <h1>Our Services</h1>
-            <h2>Need a refresh? We offer specialized Golden Retriever grooming and boarding</h2>
-            <a href="#" class="button" aria-label="Button spells Learn More. Click here to Learn More about Our Services">Learn More</a>
-          </div>  
-        </div>          
+
+      <section class="hero">
+        <div class="container-fluid p-0">
+          <div class="row g-0">
+            <div class="col-12">
+              <div class="hero-content">
+                <h1 class="hero-header">OUR SERVICES</h1>
+                <p class="hero-text">Need a refresh? We offer specialized Golden Retriever grooming and boarding</p>
+                <div>
+                  <button type="button" class="btn">Learn More</button>
+                </div>
+              </div>
+              <img src="images/services_hero_1920.webp" class="hero-image" alt="Services page hero image of golden retriever">
+            </div>
+          </div>
+        </div>
       </section>
 
-      <section>
-        <h2>Grooming and Boarding Reviews</h2>
+
+      <section class="reviews-section container my-4">
+        <div class="reviews-card">
+          <h2>Grooming and Boarding Reviews</h2>
+          <div class="row reviews-content">
+            <div class="review-items col-12 col-md-6">
+              <p>"Absolute five-star experience! The team was so gentle, patient, and welcoming with my dog. They came back looking and smelling amazing, and seemed completely stress-free. Highly recommend!"</p>
+              <div class="review-stars">
+                <img src="icons/services-star-icon.svg" alt="Services page star rating 1a">
+                <img src="icons/services-star-icon.svg" alt="Services page star rating 1b">
+                <img src="icons/services-star-icon.svg" alt="Services page star rating 1c">
+                <img src="icons/services-star-icon.svg" alt="Services page star rating 1d">
+                <img src="icons/services-star-icon.svg" alt="Services page star rating 1e">
+              </div>
+            </div>
+            <div class="review-items col-12 col-md-6">
+              <p>"Outstanding care from start to finish! The staff truly loves animals, and I felt completely at ease leaving my dog here. I got regular updates, and my pup came home happy, healthy, and well-rested. We will definitely be back!"</p>
+              <div class="review-stars">
+                <img src="icons/services-star-icon.svg" alt="Services page star rating 2a">
+                <img src="icons/services-star-icon.svg" alt="Services page star rating 2b">
+                <img src="icons/services-star-icon.svg" alt="Services page star rating 2c">
+                <img src="icons/services-star-icon.svg" alt="Services page star rating 2d">
+                <img src="icons/services-star-icon.svg" alt="Services page star rating 2e">
+              </div>
+              <div>
+                <h4>Leave a review</h4>
+                <img src="icons/services-star-icon.svg" alt="Services page star rating 3a">
+                <img src="icons/services-star-icon.svg" alt="Services page star rating 3b">
+                <img src="icons/services-star-icon.svg" alt="Services page star rating 3c">
+                <img src="icons/services-star-icon.svg" alt="Services page star rating 3d">
+                <img src="icons/services-star-icon.svg" alt="Services page star rating 3e">
+              </div>
+            </div>
+          </div>
         <img src="icons/services-paw-icon.svg" alt="Services page paw icon">
         <img src="icons/services-paw-icon.svg" alt="Services page paw icon">
-        <p>"Absolute five-star experience! The team was so gentle, patient, and welcoming with my dog. They came back looking and smelling amazing, and seemed completely stress-free. Highly recommend!"</p>
-        <img src="icons/services-star-icon.svg" alt="Services page star rating 1a">
-        <img src="icons/services-star-icon.svg" alt="Services page star rating 1b">
-        <img src="icons/services-star-icon.svg" alt="Services page star rating 1c">
-        <img src="icons/services-star-icon.svg" alt="Services page star rating 1d">
-        <img src="icons/services-star-icon.svg" alt="Services page star rating 1e">
-        <p>"Outstanding care from start to finish! The staff truly loves animals, and I felt completely at ease leaving my dog here. I got regular updates, and my pup came home happy, healthy, and well-rested. We will definitely be back!"</p>
-        <img src="icons/services-star-icon.svg" alt="Services page star rating 2a">
-        <img src="icons/services-star-icon.svg" alt="Services page star rating 2b">
-        <img src="icons/services-star-icon.svg" alt="Services page star rating 2c">
-        <img src="icons/services-star-icon.svg" alt="Services page star rating 2d">
-        <img src="icons/services-star-icon.svg" alt="Services page star rating 2e">
-        <p>Leave a review</p>
-        <img src="icons/services-star-icon.svg" alt="Services page star rating 3a">
-        <img src="icons/services-star-icon.svg" alt="Services page star rating 3b">
-        <img src="icons/services-star-icon.svg" alt="Services page star rating 3c">
-        <img src="icons/services-star-icon.svg" alt="Services page star rating 3d">
-        <img src="icons/services-star-icon.svg" alt="Services page star rating 3e">
         <img src="icons/services-paw-icon.svg" alt="Services page paw icon">
         <img src="icons/services-paw-icon.svg" alt="Services page paw icon">    
       </section>
       
-      <section class="wrapper">
-        <div class="grooming">
-          <h2>Grooming</h2>
-          <p> Shampoo + Deep conditioning 
+      <section class="grooming-section container my-4">
+        <div class="row g-0">
+          <div class="grooming-content col-12 col-md-6">
+            <h2>Grooming</h2>
+            <p>Shampoo + Deep conditioning 
               De-shed 
               Skin + Weight + Coat assessment
               Ear Cleaning
-              Nail trim
-          </p>
-          <a href="#" class="button" aria-label="Button spells Book Now. Click here to book a grooming appointment">Book Now</a>
-          <a href="#" class="button" aria-label="Button spells Learn More. Click here to Learn More about golden retriever grooming">Learn More</a>
-        </div>
-        <img src="images/services_grooming.webp" alt="Services page Grooming section image one of golden retriever"></a>
+              Nail trim</p>
+            <a href="#" class="btn" aria-label="Button spells Book Now. Click here to book a grooming appointment">Book Now</a>
+            <a href="#" class="btn" aria-label="Button spells Learn More. Click here to learn more about our grooming services">Learn More</a>
+          </div>
+          <div class="grooming-image col-12 col-md-6">
+            <img src="images/services_grooming.webp" alt="Services page Grooming section image of a golden retriever"></a>
+          </div>
+        </div>  
       </section>
-              
-      <section class="wrapper">
-        <div class="boarding">
-          <h2>Boarding</h2>
-          <p> Group or individual outdoor time
+      
+      <section class="boarding-section container my-4">
+        <div class="row g-0">
+          <div class="boarding-image col-12 col-md-6">
+            <img src="images/services_boarding.webp" alt="Services page Boarding section image of a golden retriever"></a>
+          </div>
+          <div class="boarding-content col-12 col-md-6">
+            <h2>Boarding</h2>
+            <p>Group or individual outdoor time
               Specialized feeding or medication administration
-              Daily pictures/videos upon request
-          </p>
-          <a href="#" class="button" aria-label="Button spells Book Now. Click here to book a boarding appointment">Book Now</a>
-          <a href="#" class="button" aria-label="Button spells Learn More. Click here to Learn More about boarding your golden retriever">Learn More</a>
-        </div>
-        <img src="images/services_boarding.webp" alt="Services page Grooming section image one of golden retriever"></a>
+              Daily pictures/videos upon request</p>
+            <a href="#" class="btn" aria-label="Button spells Book Now. Click here to book boarding dates">Book Now</a>
+            <a href="#" class="btn" aria-label="Button spells Learn More. Click here to learn more about our boarding services">Learn More</a>
+          </div>
+        </div>  
       </section>
     </main>
       
-    <footer class="wrapper">
-      <div class="footer-contacts">
-        <div>
-          <img src="icons/footer-email-icon.svg" width="32" alt="Email">
-          <a href="mailto:email@gmail.com">email@gmail.com</a>   
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-6">
+            <div>
+              <img src="icons/footer-email-icon.svg" width="32" alt="Email">
+              <a href="mailto:email@gmail.com">email@gmail.com</a>   
+            </div>
+            <div>
+              <img src="icons/footer-phone-icon.svg" width="32" alt="Phone">
+              <a href="tel:613-123-4567">613-123-4567</a>  
+            </div>
+          </div>    
+          <div class="col-12 col-md-6">
+            <div class="d-flex justify-content-end gap-3">
+              <a href="#" aria-label="Facebook"><img src="icons/footer-fb-icon.svg" width="32" alt="Facebook"></a>
+              <a href="#" aria-label="TikTok"><img src="icons/footer-tt-icon.svg" width="32" alt="TikTok"></a>
+              <a href="#" aria-label="Instagram"><img src="icons/footer-ig-icon.svg" width="32" alt="Instagram"></a>
+              <a href="#" aria-label="YouTube"><img src="icons/footer-yt-icon.svg" width="32" alt="YouTube"></a>
+            </div>
+          </div>  
         </div>
-        <div>
-          <img src="icons/footer-phone-icon.svg" width="32" alt="Phone">
-          <a href="tel:613-123-4567">613-123-4567</a>  
-        </div>
-      </div>    
-      
-      <div class="footer-socials">
-        <div>
-          <a href="#" aria-label="Facebook">
-            <img src="icons/footer-fb-icon.svg" width="32" alt="Facebook">
-          </a>
-        </div>
-        <div>
-          <a href="#" aria-label="TikTok">
-            <img src="icons/footer-tt-icon.svg" width="32" alt="TikTok">
-          </a>
-        </div>
-        <div>
-          <a href="#" aria-label="Instagram">
-            <img src="icons/footer-ig-icon.svg" width="32" alt="Instagram">
-          </a>
-        </div>
-        <div>
-          <a href="#" aria-label="YouTube">
-            <img src="icons/footer-yt-icon.svg" width="32" alt="YouTube">
-          </a>
-        </div>
-      </div>    
+      </div>  
     </footer>
       
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>

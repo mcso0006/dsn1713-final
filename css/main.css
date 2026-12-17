@@ -1,0 +1,664 @@
+:root {
+  --olive: #4d4d2c;
+  --beige: #f1eccd;
+  --li-blue: #d8e7ea;
+  --li-green: #bfbf91;
+  --li-yellow: #ead377;
+
+  --text-primary: #000000;
+  --text-light: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Fredoka", sans-serif;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: var(--beige);
+}
+
+.btn {
+  display: inline-block;
+  background-color: var(--li-yellow);
+  color: var(--olive);
+  border: none;
+  text-decoration: none;
+  padding: 10px 30px;
+  border-radius: 5px;
+  width: 160px;
+  height: 40px;
+}
+
+.btn:active,
+.btn:hover {
+  background-color: var(--beige);
+  color: var(--olive);
+}
+
+
+
+
+
+
+
+
+
+
+.navbar {
+  background-color: var(--olive);
+}
+
+.navbar .nav-link {
+  color: var(--text-light);
+}
+
+/* how do i make the navbar menu items change color based on the selection and/or the page currently visited */
+.navbar .nav-link.active {
+  color: var(--li-yellow);
+}
+
+/* how do i remove the border and change the color of the hamburger menu?*/
+
+.navbar .navbar-toggler-icon {
+  color: var(--beige);
+}
+
+
+
+
+
+
+
+
+
+/* how do i scale the text to different view ports, how do i place the text in it's correct place? how do i change the tint of the image so that the text is readable?*/
+.hero {
+  width: 100%;
+  position: relative;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.hero-logo {
+  width: 45%;
+  position: absolute;
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero-content {
+  position: absolute;
+}
+
+.hero-header, 
+.hero-text {
+  color: var(--beige);
+}
+
+.hero-header {
+  font-weight: 1000;
+  font-size: 40px;
+}
+
+.hero-text {
+  font-weight: 400;
+  font-size: 20px;
+}
+
+
+
+
+
+
+
+
+
+/* how do i keep the content and image in a balanced row? (the image shrinks too small). The border radius doesn't seem to be working? */
+.mission {
+  border-radius: 10px;
+}
+
+.mission-content {
+  background-color: var(--li-blue);
+  padding: 20px;
+}
+
+.mission-content h2 {
+  font-weight: 800;
+}
+
+.mission p {
+  font-size: 16px;
+}
+
+.mission-image {
+  padding: 0;
+  min-width: 0;
+}
+
+.mission-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+
+
+
+
+
+
+
+
+/* the images are stretching, and not placing correctly at different view ports. There is no gap between the two sections. */
+.puppies-guardians {
+  border-radius: 10px;
+}
+
+.puppies-images,
+.guardians-images {
+  display: flex;
+  gap: 10px; 
+}
+
+.puppies-images img,
+.guardians-images img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+
+.puppies-content, 
+.guardians-content {
+  background-color: var(--li-green);
+  padding: 20px;
+  border-radius: 10px;
+  gap: 10px;
+}
+
+.puppies-content h2,
+.guardians-content h2 {
+  font-weight: 800;
+}
+
+.puppies-content p,
+.guardians-content p {
+  font-size: 16px;
+}
+
+
+
+
+
+
+
+
+
+/* the service content heights vary at the largest view port and I can't seem to find a good balance between the two cards. I chosue height:auto but this doesn't seem to address the issue at the large view port.  */
+.boarding-grooming-card {
+  height: 100%;
+}
+
+.boarding-grooming-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px 10px 0 0;
+}
+
+.service-content {
+  background-color: var(--li-yellow);
+  padding: 20px;
+  border-radius: 0 0 10px 10px;
+  height: auto;
+}
+
+.service-content h2 {
+  font-weight: 800;
+}
+
+.service-content p {
+  font-size: 16px;
+}
+
+.btn-boarding-grooming {
+  display: inline-block;
+  background-color: var(--li-blue);
+  color: var(--olive);
+  border: none;
+  text-decoration: none;
+  padding: 10px 30px;
+  border-radius: 5px;
+}
+
+.btn-boarding-grooming:active,
+.btn-boarding-grooming:hover {
+  background-color: var(--beige);
+  color: var(--olive);
+}
+
+
+
+
+
+
+
+
+
+.customers-content,
+.customers-review {
+  background-color: var(--li-green);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.customers-content h2 {
+  font-weight: 800;
+}
+
+.customers-content p {
+  font-size: 16px;
+}
+
+.customers-review {
+  position: relative;
+  text-align: center;
+}
+
+.customers-stars {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.customers-stars img {
+  width: 24px;
+  height: 24px;
+}
+
+.customers-quote {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.customers-name {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+
+
+
+
+
+
+
+
+.gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+
+
+
+
+
+
+
+
+/* cards are generally fine, except the male side is slight taller than the female side at the largest viewport */
+.dogs-section {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.dog-card {
+  height: 100%;
+}
+
+.dog-card-header {
+  padding: 16px 24px;
+  border-radius: 10px 10px 0 0;
+}
+
+.male-card .dog-card-header,
+.male-card .dog-card-details {
+  background-color: var(--li-blue);
+}
+
+.female-card .dog-card-header,
+.female-card .dog-card-details  {
+  background-color: var(--li-green);
+}
+
+.dog-card-header h2 {
+  font-size: 24px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.dog-card-image {
+  width: 100%;
+  height: auto;
+}
+
+.dog-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.dog-card-details {
+  display: grid;
+  grid-template-columns: 30% 70%;
+  padding: 16px 24px;
+  border-radius: 0 0 10px 10px;
+}
+
+.dog-name h3 {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.dog-info p {
+  font-size: 16px;
+}
+
+
+
+
+
+
+
+
+
+/* similar to the mission section on the home page I can't seem to figure out how to make the border radius happen for both the large and small viewports. The images for litters, previous and retired sections don't scale well between the different screen sizes. */
+.litters-section {
+  border-radius: 10px;
+}
+
+.litters-content {
+  display: flex;
+  background-color: var(--li-yellow);
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+}
+
+.litters-content h2 {
+  font-weight: 800;
+}
+
+.litters-content p {
+  font-size: 16px;
+}
+
+.litters-content .btn {
+  align-self: center;
+}
+
+.litters-image {
+  padding: 0;
+  min-width: 0;
+}
+
+.litters-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.btn-litters {
+  background-color: var(--li-blue);
+}
+
+
+
+
+
+
+
+
+
+
+.previous-section {
+  border-radius: 10px;
+}
+
+.previous-content {
+  display: flex;
+  background-color: var(--li-blue);
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+}
+
+.previous-content h2 {
+  font-weight: 800;
+}
+
+.previous-content p {
+  font-size: 16px;
+}
+
+.previous-content .btn {
+  align-self: center;
+}
+
+.previous-image {
+  padding: 0;
+  min-width: 0;
+}
+
+.previous-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 200px;
+}
+
+
+
+
+
+
+
+
+
+.retired-section {
+  border-radius: 10px;
+}
+
+.retired-content {
+  display: flex;
+  background-color: var(--li-green);
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+}
+
+.retired-content h2 {
+  font-weight: 800;
+}
+
+.retired-content p {
+  font-size: 16px;
+}
+
+.retired-content .btn {
+  align-self: center;
+}
+
+.retired-image {
+  padding: 0;
+  min-width: 0;
+}
+
+.retired-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 200px;
+}
+
+
+
+
+
+
+
+
+/* I have no idea how to recreate the review section field, or how to place the decorative paws.*/
+.reviews-section {
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.reviews-card {
+  background-color: var(--li-yellow);
+  width: 100%;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.reviews-card h2 {
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.reviews-content {
+  align-items: top;
+}
+
+.review-item {
+  text-align: center;
+  padding: 12px 20px;
+}
+
+.review-item p {
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.review-stars {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 20px;
+}
+
+.review-stars img {
+  width: 16px;
+  height: 16px;
+}
+
+
+
+
+
+
+
+
+
+/* similar to the mission section on the home page I can't seem to figure out how to make the border radius happen for both the large and small viewports. The images for grooming and boarding sections don't scale well between the different screen sizes. */
+.grooming-section {
+  border-radius: 10px;
+}
+
+.grooming-content {
+  display: flex;
+  background-color: var(--li-green);
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+}
+
+.grooming-content h2 {
+  font-weight: 800;
+}
+
+.grooming-content p {
+  font-size: 16px;
+}
+
+.grooming-content .btn {
+  align-self: center;
+}
+
+.grooming-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+
+
+
+
+
+
+
+.boarding-section {
+  border-radius: 10px;
+}
+
+.boarding-content {
+  display: flex;
+  background-color: var(--li-green);
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+}
+
+.boarding-content h2 {
+  font-weight: 800;
+}
+
+.boarding-content p {
+  font-size: 16px;
+}
+
+.boarding-content .btn {
+  display: block;
+  align-self: center;
+}
+
+.boarding-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+
+
+
+/* How do i have the social media icons appear on the left of the footer at the smaller view ports? how do i separate the email and phone number from the icons? */
+
+.footer {
+  background-color: var(--olive);
+  color: var(--text-light);
+  padding: 40px 0;
+}
+
+.footer a {
+  color: var(--text-light);
+  text-decoration: none;
+}

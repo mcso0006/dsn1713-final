@@ -9,122 +9,169 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
             
     <link rel="stylesheet" href="css/main.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   </head>
 
   <body>
-    <header class="wrapper">
-      <nav class="navigation">
-      <a href="#" class="nav-logo"><img src="icons/nav-logo.svg" alt="Fly Goldens logo">Fly Goldens</a>
-        <div>
-          <ul class="nav-links">
-            <li><a href="index.html" aria-label="Link to Home page">Home</a></li>
-            <li><a href="dogs.html" aria-label="Link to Dogs page">Dogs</a></li>
-            <li><a href="services.html" aria-label="Link to Services page">Services</a></li>
-          </ul>
+
+    <header>
+      <nav class="navbar navbar-expand-lg">
+        <div class="container p-3">
+          <a class="navbar-brand" href="index.html"><img src="icons/nav-logo.svg" alt="Fly Goldens logo" width="125" height="auto">
+          </a>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarnav" aria-controls="navbarnav" aira-expanded="false", aria-label="toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+          </button>
+          
+          <div class="collapse navbar-collapse" id="navbarnav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link active" href="index.html" aria-label="Link to Home page">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="dogs.html" aria-label="Link to Dogs page">Dogs</a></li>  
+              <li class="nav-item"><a class="nav-link" href="services.html" aria-label="Link to Services page">Services</a></li>
+            </ul>
+          </div>    
         </div>
       </nav>
     </header>
 
     <main>
-      <section class="wrapper">
-        <div class="hero-dogservices">
-          <img class="dogs-hero" src="images/dogs_hero_1920.webp" alt="Dogs page hero image of golden retriever puppies">
-          <div class="hero-dogservices-text">  
-            <h1>Our Dogs</h1>
-            <h2>We are currently reserving puppies for Summer 2027</h2>
-            <a href="#" class="button" aria-label="Button spells Learn More. Click here to Learn More about Our Dogs">Learn More</a>
+
+      <section class="hero">
+        <div class="container-fluid p-0">
+          <div class="row g-0">
+            <div class="col-12">
+              <div class="hero-content">
+                <h1 class="hero-header">OUR DOGS</h1>
+                <p class="hero-text">We are currently reserving puppies for Summer 2027</p>
+                <div>
+                  <button type="button" class="btn">Learn More</button>
+                </div>
+              </div>
+              <img src="images/dogs_hero_1920.webp" class="hero-image" alt="Dogs page hero image of golden retriever puppies">
+            </div>
           </div>
         </div>
       </section>
+        
       
-      <section class="wrapper">
-        <div class="dogs-card">
-          <h1>Males</h1>
-          <img src="images/dogs_male.webp" alt="Dogs page Males section image of golden retriever">
-          <h3>Shadow</h3>
-          <p>Age: 4 years old.</p>
-          <p>Litters: Shadow contributed to two litters. One with Daisy, which produced 7 pups, and one with Lady Bug, which produced 6 pups.</p> 
-          <p>Parents: Max, a champion golden retriever from Great Britain, and our very own Ginger produced Shadow, as well as 5 other pups from the same litter.</p>
-        </div>
-        <div class="dogs-card">
-          <h1>Females</h1>
-          <img src="images/dogs_female.webp" alt="Dogs page Females section image of golden retriever">
-          <h3>Krissy</h3>
-          <p>Age: 2 years old.</p>
-          <p>Litters: Krissy is one of our younger dogs. Already a champion, Krissy is also preparing for their first litter.</p> 
-          <p>Parents: Ginger, one of our retiring breeding dogs, and Chance produced Krissy, as well as 6 other pups from the same litter.</p>
-        </div>
+      <section class="dogs-section container my-4">
+        <div class="row g-3">
+          
+          <div class="col-12 col-md-6">
+            <div class="dog-card male-card">
+              
+              <div class="dog-card-header">
+                <h2>Males</h2>
+              </div>
+              <div class="dog-card-image">
+                <img src="images/dogs_male.webp" alt="Dogs page Males section image of golden retriever">
+              </div>
+              <div class="dog-card-details">
+                <div class="dog-name">
+                  <h3>Shadow</h3>
+                </div>
+                <div class="dog-info">  
+                  <p><strong>Age:</strong> 4 years old.</p>
+                  <p><strong>Litters:</strong> Shadow contributed to two litters. One with Daisy, which produced 7 pups, and one with Lady Bug, which produced 6 pups.</p> 
+                  <p><strong>Parents:</strong> Max, a champion golden retriever from Great Britain, and our very own Ginger produced Shadow, as well as 5 other pups from the same litter.</p>
+                </div>  
+              </div>  
+            </div>
+          </div>
+          
+          <div class="col-12 col-md-6">
+            <div class="dog-card female-card">
+              
+              <div class="dog-card-header">
+                <h2>Females</h2>
+              </div>
+              <div class="dog-card-image">
+                <img src="images/dogs_female.webp" alt="Dogs page Females section image of golden retriever">
+              </div>
+              <div class="dog-card-details">
+                <div class="dog-name">
+                  <h3>Krissy</h3>
+                </div>
+                <div class="dog-info">  
+                  <p><strong>Age:</strong> 2 years old.</p>
+                  <p><strong>Litters:</strong> Krissy is one of our younger dogs. Already a champion, Krissy is also preparing for their first litter.</p> 
+                  <p><strong>Parents:</strong> Ginger, one of our retiring breeding dogs, and Chance produced Krissy, as well as 6 other pups from the same litter.</p>
+                </div>  
+              </div>  
+            </div>
+          </div>    
+        </div>      
       </section>
 
-      <section class="wrapper">
-        <div class="current-previous-retired">
-          <h2>Current and Upcoming Litters</h2>
-          <p>At Fly Goldens, we are passionate about breeding happy and healthy Fly Golden puppies. We take pride in providing our puppies with the best care and attention, and we ensure that they are well socialized from an early age. Our breeding program focuses on producing puppies with excellent temperament, conformation, and health, ensuring that they will make the perfect addition to any family. We offer a health guarantee with all of our puppies and are here to provide ongoing support to our puppy owners.</p>
-          <a href="#" class="button" aria-label="Button spells Adopt. Click here to begin ownership adoption process">Adopt</a>
-        </div>
-        <div class="current-previous-retired-image">
-          <img src="images/dogs_cul.webp" alt="Dogs page Current and Upcoming Litters section image of golden retriever puppies"></a>
-        </div>
+      <section class="litters-section container my-4">
+        <div class="row g-0">
+          <div class="litters-content col-12 col-md-6">
+            <h2>Current and Upcoming Litters</h2>
+            <p>At Fly Goldens, we are passionate about breeding happy and healthy Fly Golden puppies. We take pride in providing our puppies with the best care and attention, and we ensure that they are well socialized from an early age. Our breeding program focuses on producing puppies with excellent temperament, conformation, and health, ensuring that they will make the perfect addition to any family. We offer a health guarantee with all of our puppies and are here to provide ongoing support to our puppy owners.</p>
+            <a href="#" class="btn" aria-label="Button spells Adopt. Click here to begin ownership adoption process">Adopt</a>
+          </div>
+          <div class="litters-image col-12 col-md-6">
+            <img src="images/dogs_cul.webp" alt="Dogs page Current and Upcoming Litters section image of golden retriever puppies"></a>
+          </div>
+        </div>  
       </section>
       
-      <section class="wrapper">
-        <div class="current-previous-retired">
-          <h2>Previous Litters</h2>
-          <p>Fly Goldens have been breeding champion golden retrievers for over 15 years. We are proud to have goldens in pet homes all across Canada, in the United States, and Champions/Grand Champions in 5 different countries around the world. Golden retrievers are reliable and loyal companions for any size dwelling and family. Take a moment to check out the stories and pictures of previous Fly Golden litters.</p>
-          <a href="#" class="button" aria-label="Button spells Learn More. Click here to Learn More about our previous litters">Learn More</a>
-        </div>
-        <div class="current-previous-retired-image">
-          <img src="images/dogs_litters.webp" alt="Dogs page Previous Litters section image of golden retriever puppies"></a> 
-        </div>
+      <section class="previous-section container my-4">
+        <div class="row g-0">
+          <div class="col-12 col-md-6 previous-image">
+            <img src="images/dogs_litters.webp" alt="Dogs page Previous Litters section image of a golden retriever puppy"></a>
+          </div>
+          <div class="col-12 col-md-6 previous-content">
+            <h2>Previous Litters</h2>
+            <p>Fly Goldens have been breeding champion golden retrievers for over 15 years. We are proud to have goldens in pet homes all across Canada, in the United States, and Champions/Grand Champions in 5 different countries around the world. Golden retrievers are reliable and loyal companions for any size dwelling and family. Take a moment to check out the stories and pictures of previous Fly Golden litters.</p>
+            <a href="#" class="btn" aria-label="Button spells Learn More. Click here to learn more about our previous litters">Learn More</a>
+          </div>
       </section>
-      
-      <section class="wrapper">
-        <div class="current-previous-retired">
-          <h2>Retired Dogs</h2>
-          <p>Every dog deserves an enjoyable life full of happiness and tennis balls! Our dogs retire by the age of six and we ensure they receive a proper Guardian home or we continue to care for them here at Fly Goldens. Learn more about our retired dogs and follow their journey’s as we document their lives here.</p>
-          <a href="#" class="button" aria-label="Button spells Learn More. Click here to Learn More about our retired dogs">Learn More</a>
-        </div>
-        <div class="current-previous-retired-image">
-          <img src="images/dogs_retired.webp" alt="Dogs page Retired Dogs section image of golden retriever puppies"></a>
-        </div>
+
+      <section class="retired-section container my-4">
+        <div class="row g-0">
+          <div class="col-12 col-md-6 retired-content">
+            <h2>Retired Dogs</h2>
+            <p>Every dog deserves an enjoyable life full of happiness and tennis balls! Our dogs retire by the age of six and we ensure they receive a proper Guardian home or we continue to care for them here at Fly Goldens. Learn more about our retired dogs and follow their journey’s as we document their lives here.</p>
+            <a href="#" class="btn" aria-label="Button spells Learn More. Click here to learn more about our retired dogs">Learn More</a>
+          </div>
+          <div class="col-12 col-md-6 retired-image">
+            <img src="images/dogs_retired.webp" alt="Dogs page Retired Dogs section image of a golden retriever"></a>
+          </div>
       </section>
     </main>
       
 
-    <footer class="wrapper">
-      <div class="footer-contacts">
-        <div>
-          <img src="icons/footer-email-icon.svg" width="32" alt="Email">
-          <a href="mailto:email@gmail.com">email@gmail.com</a>   
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-6">
+            <div>
+              <img src="icons/footer-email-icon.svg" width="32" alt="Email">
+              <a href="mailto:email@gmail.com">email@gmail.com</a>   
+            </div>
+            <div>
+              <img src="icons/footer-phone-icon.svg" width="32" alt="Phone">
+              <a href="tel:613-123-4567">613-123-4567</a>  
+            </div>
+          </div>    
+          <div class="col-12 col-md-6">
+            <div class="d-flex justify-content-end gap-3">
+              <a href="#" aria-label="Facebook"><img src="icons/footer-fb-icon.svg" width="32" alt="Facebook"></a>
+              <a href="#" aria-label="TikTok"><img src="icons/footer-tt-icon.svg" width="32" alt="TikTok"></a>
+              <a href="#" aria-label="Instagram"><img src="icons/footer-ig-icon.svg" width="32" alt="Instagram"></a>
+              <a href="#" aria-label="YouTube"><img src="icons/footer-yt-icon.svg" width="32" alt="YouTube"></a>
+            </div>
+          </div>  
         </div>
-        <div>
-          <img src="icons/footer-phone-icon.svg" width="32" alt="Phone">
-          <a href="tel:613-123-4567">613-123-4567</a>  
-        </div>
-      </div>    
-      
-      <div class="footer-socials">
-        <div>
-          <a href="#" aria-label="Facebook">
-            <img src="icons/footer-fb-icon.svg" width="32" alt="Facebook">
-          </a>
-        </div>
-        <div>
-          <a href="#" aria-label="TikTok">
-            <img src="icons/footer-tt-icon.svg" width="32" alt="TikTok">
-          </a>
-        </div>
-        <div>
-          <a href="#" aria-label="Instagram">
-            <img src="icons/footer-ig-icon.svg" width="32" alt="Instagram">
-          </a>
-        </div>
-        <div>
-          <a href="#" aria-label="YouTube">
-            <img src="icons/footer-yt-icon.svg" width="32" alt="YouTube">
-          </a>
-        </div>
-      </div>    
+      </div>  
     </footer>
       
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
