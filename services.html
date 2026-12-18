@@ -7,7 +7,10 @@
     <title>DSN1713 Final Assignment</title>
           
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-            
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
     <link rel="stylesheet" href="css/main.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,8 +24,8 @@
   <body>
 
     <header>
-      <nav class="navbar navbar-expand-lg">
-        <div class="container p-3">
+      <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+        <div class="container p-0">
           <a class="navbar-brand" href="index.html"><img src="icons/nav-logo.svg" alt="Fly Goldens logo" width="125" height="auto">
           </a>
 
@@ -32,9 +35,9 @@
           
           <div class="collapse navbar-collapse" id="navbarnav">
             <ul class="navbar-nav ms-auto">
-              <li class="nav-item"><a class="nav-link active" href="index.html" aria-label="Link to Home page">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="index.html" aria-label="Link to Home page">Home</a></li>
               <li class="nav-item"><a class="nav-link" href="dogs.html" aria-label="Link to Dogs page">Dogs</a></li>  
-              <li class="nav-item"><a class="nav-link" href="services.html" aria-label="Link to Services page">Services</a></li>
+              <li class="nav-item"><a class="nav-link active" href="services.html" aria-label="Link to Services page">Services</a></li>
             </ul>
           </div>    
         </div>
@@ -43,15 +46,15 @@
 
     <main>
 
-      <section class="hero">
-        <div class="container-fluid p-0">
+      <section class="hero services">
+        <div class="container-fluid container p-0">
           <div class="row g-0">
-            <div class="col-12">
+            <div class="d-flex align-items-center col-12">
               <div class="hero-content">
                 <h1 class="hero-header">OUR SERVICES</h1>
                 <p class="hero-text">Need a refresh? We offer specialized Golden Retriever grooming and boarding</p>
                 <div>
-                  <button type="button" class="btn">Learn More</button>
+                  <button type="button" class="btn animate__animated animate__zoomInLeft">Learn More</button>
                 </div>
               </div>
               <img src="images/services_hero_1920.webp" class="hero-image" alt="Services page hero image of golden retriever">
@@ -84,33 +87,26 @@
                 <img src="icons/services-star-icon.svg" alt="Services page star rating 2d">
                 <img src="icons/services-star-icon.svg" alt="Services page star rating 2e">
               </div>
-              <div>
-                <h4>Leave a review</h4>
-                <img src="icons/services-star-icon.svg" alt="Services page star rating 3a">
-                <img src="icons/services-star-icon.svg" alt="Services page star rating 3b">
-                <img src="icons/services-star-icon.svg" alt="Services page star rating 3c">
-                <img src="icons/services-star-icon.svg" alt="Services page star rating 3d">
-                <img src="icons/services-star-icon.svg" alt="Services page star rating 3e">
-              </div>
             </div>
           </div>
-        <img src="icons/services-paw-icon.svg" alt="Services page paw icon">
-        <img src="icons/services-paw-icon.svg" alt="Services page paw icon">
-        <img src="icons/services-paw-icon.svg" alt="Services page paw icon">
-        <img src="icons/services-paw-icon.svg" alt="Services page paw icon">    
+        </div>
       </section>
       
       <section class="grooming-section container my-4">
         <div class="row g-0">
           <div class="grooming-content col-12 col-md-6">
             <h2>Grooming</h2>
-            <p>Shampoo + Deep conditioning 
-              De-shed 
-              Skin + Weight + Coat assessment
-              Ear Cleaning
-              Nail trim</p>
-            <a href="#" class="btn" aria-label="Button spells Book Now. Click here to book a grooming appointment">Book Now</a>
-            <a href="#" class="btn" aria-label="Button spells Learn More. Click here to learn more about our grooming services">Learn More</a>
+            <ul>
+              <li>Shampoo + Deep conditioning</li>
+              <li>De-shed</li>
+              <li>Skin + Weight + Coat assessment</li>
+              <li>Ear Cleaning</li>
+              <li>Nail trim</li>
+            </ul>
+            <div class="d-flex justify-content-center gap-2 mt-3">
+              <a href="#" class="btn" aria-label="Button spells Book Now. Click here to book a grooming appointment">Book Now</a>
+              <a href="#" class="btn" aria-label="Button spells Learn More. Click here to learn more about our grooming services">Learn More</a>
+            </div>
           </div>
           <div class="grooming-image col-12 col-md-6">
             <img src="images/services_grooming.webp" alt="Services page Grooming section image of a golden retriever"></a>
@@ -128,11 +124,14 @@
             <p>Group or individual outdoor time
               Specialized feeding or medication administration
               Daily pictures/videos upon request</p>
-            <a href="#" class="btn" aria-label="Button spells Book Now. Click here to book boarding dates">Book Now</a>
-            <a href="#" class="btn" aria-label="Button spells Learn More. Click here to learn more about our boarding services">Learn More</a>
+            <div class="d-flex justify-content-center gap-2 mt-3">
+              <a href="#" class="btn" aria-label="Button spells Book Now. Click here to book boarding dates">Book Now</a>
+              <a href="#" class="btn" aria-label="Button spells Learn More. Click here to learn more about our boarding services">Learn More</a>
+            </div>
           </div>
         </div>  
       </section>
+
     </main>
       
     <footer class="footer">
@@ -149,7 +148,7 @@
             </div>
           </div>    
           <div class="col-12 col-md-6">
-            <div class="d-flex justify-content-end gap-3">
+            <div class="d-flex justify-content-md-end justify-content-sm-start gap-3">
               <a href="#" aria-label="Facebook"><img src="icons/footer-fb-icon.svg" width="32" alt="Facebook"></a>
               <a href="#" aria-label="TikTok"><img src="icons/footer-tt-icon.svg" width="32" alt="TikTok"></a>
               <a href="#" aria-label="Instagram"><img src="icons/footer-ig-icon.svg" width="32" alt="Instagram"></a>
@@ -161,6 +160,14 @@
     </footer>
       
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  
+  <script>
+  AOS.init();
+  </script>  
 
   </body>
 </html>

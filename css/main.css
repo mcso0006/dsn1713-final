@@ -17,9 +17,15 @@ h1, h2, h3, h4, h5, h6 {
   font-family: "Fredoka", sans-serif;
 }
 
+h1 {
+  font-size: 2.5rem;
+  line-height: .90;
+}
+
 body {
   font-family: "Montserrat", sans-serif;
   background-color: var(--beige);
+  font-size: 1rem;
 }
 
 .btn {
@@ -57,16 +63,10 @@ body {
   color: var(--text-light);
 }
 
-/* how do i make the navbar menu items change color based on the selection and/or the page currently visited */
 .navbar .nav-link.active {
   color: var(--li-yellow);
 }
 
-/* how do i remove the border and change the color of the hamburger menu?*/
-
-.navbar .navbar-toggler-icon {
-  color: var(--beige);
-}
 
 
 
@@ -76,12 +76,20 @@ body {
 
 
 
-/* how do i scale the text to different view ports, how do i place the text in it's correct place? how do i change the tint of the image so that the text is readable?*/
 .hero {
   width: 100%;
   position: relative;
   margin-top: 0;
   margin-bottom: 0;
+  background-size: cover;
+}
+
+.dogs {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/dogs_hero_1920.webp);
+}
+
+.services {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/services_hero_1920.webp);
 }
 
 .hero-logo {
@@ -93,10 +101,15 @@ body {
   width: 100%;
   height: auto;
   display: block;
+  filter: brightness(0.5);
+  position: relative;
+  z-index: -1;
 }
 
 .hero-content {
   position: absolute;
+  width: 30%;
+  padding: 10px;
 }
 
 .hero-header, 
@@ -105,13 +118,27 @@ body {
 }
 
 .hero-header {
-  font-weight: 1000;
-  font-size: 40px;
+  font-weight: 700;
+  font-size: 6rem;
 }
 
 .hero-text {
   font-weight: 400;
-  font-size: 20px;
+  font-size: 2rem;
+}
+
+@media screen and (max-width: 992px) {
+  .hero-content {
+    width: 50%;
+  }
+  
+  .hero-header {
+    font-size: 2rem;
+  }
+
+  .hero-text {
+    font-size: 1rem;
+  }
 }
 
 
@@ -122,7 +149,7 @@ body {
 
 
 
-/* how do i keep the content and image in a balanced row? (the image shrinks too small). The border radius doesn't seem to be working? */
+
 .mission {
   border-radius: 10px;
 }
@@ -130,6 +157,7 @@ body {
 .mission-content {
   background-color: var(--li-blue);
   padding: 20px;
+  border-radius: 10px 0 0 10px;
 }
 
 .mission-content h2 {
@@ -142,12 +170,22 @@ body {
 
 .mission-image {
   padding: 0;
+  border-radius: 0 10px 10px 0;
 }
 
 .mission-image img {
   display: block;
-  width: 100%;
-  height: auto;
+  height: 100%;
+}
+
+@media screen and (max-width: 992px) {
+  .mission-image {
+    border-radius: 0 0 10px 10px;
+  }
+
+  .mission-content {
+    border-radius: 10px 10px 0 0;
+  }
 }
 
 
@@ -159,7 +197,6 @@ body {
 
 
 
-/* the images are stretching, and not placing correctly at different view ports. There is no gap between the two sections. */
 .puppies-guardians {
   border-radius: 10px;
 }
@@ -183,7 +220,7 @@ body {
   background-color: var(--li-green);
   padding: 20px;
   border-radius: 10px;
-  gap: 10px;
+  height: 100%
 }
 
 .puppies-content h2,
@@ -196,6 +233,25 @@ body {
   font-size: 16px;
 }
 
+@media screen and (max-width: 768px) {
+  .puppies-images {
+    flex-direction: row !important;
+    gap: 10px;
+  }
+  
+  .puppies-images img {
+    width: calc(50% - 5px);
+  }
+
+  .guardians-images {
+    flex-direction: row !important;
+    gap: 10px;
+  }
+  
+  .guardians-images img {
+    width: calc(50% - 5px);
+  }
+}
 
 
 
@@ -204,7 +260,8 @@ body {
 
 
 
-/* the service content heights vary at the largest view port and I can't seem to find a good balance between the two cards. I chosue height:auto but this doesn't seem to address the issue at the large view port.  */
+
+
 .boarding-grooming-card {
   height: 100%;
 }
@@ -246,6 +303,7 @@ body {
   background-color: var(--beige);
   color: var(--olive);
 }
+
 
 
 
@@ -306,6 +364,7 @@ body {
 
 
 
+
 .gallery img {
   display: block;
   width: 100%;
@@ -321,13 +380,16 @@ body {
 
 
 
-/* cards are generally fine, except the male side is slight taller than the female side at the largest viewport */
+
 .dogs-section {
   margin-top: 20px;
   margin-bottom: 20px;
 }
 
 .dog-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
   height: 100%;
 }
 
@@ -387,7 +449,7 @@ body {
 
 
 
-/* similar to the mission section on the home page I can't seem to figure out how to make the border radius happen for both the large and small viewports. The images for litters, previous and retired sections don't scale well between the different screen sizes. */
+
 .litters-section {
   border-radius: 10px;
 }
@@ -398,6 +460,7 @@ body {
   flex-direction: column;
   justify-content: center;
   padding: 20px;
+  border-radius: 10px 0 0 10px;
 }
 
 .litters-content h2 {
@@ -421,10 +484,20 @@ body {
   display: block;
   width: 100%;
   height: auto;
+  border-radius: 0 10px 10px 0;
 }
 
 .btn-litters {
   background-color: var(--li-blue);
+}
+
+@media screen and (max-width: 992px) {
+  .litters-content {
+    border-radius: 10px 10px 0 0;
+  }
+  .litters-image img {
+    border-radius: 0 0 10px 10px;
+  }  
 }
 
 
@@ -446,6 +519,7 @@ body {
   flex-direction: column;
   justify-content: center;
   padding: 20px;
+  border-radius: 0 10px 10px 0;
 }
 
 .previous-content h2 {
@@ -470,7 +544,18 @@ body {
   width: 100%;
   height: auto;
   min-height: 200px;
+  border-radius: 10px 0 0 10px;
 }
+
+@media screen and (max-width: 992px) {
+  .previous-content {
+    border-radius: 0 0 10px 10px;
+  }
+  .previous-image img {
+    border-radius: 10px 10px 0 0;
+  }  
+}
+
 
 
 
@@ -490,6 +575,7 @@ body {
   flex-direction: column;
   justify-content: center;
   padding: 20px;
+  border-radius: 10px 0 0 10px;
 }
 
 .retired-content h2 {
@@ -514,6 +600,16 @@ body {
   width: 100%;
   height: auto;
   min-height: 200px;
+  border-radius: 0 10px 10px 0;
+}
+
+@media screen and (max-width: 992px) {
+  .retired-content {
+    border-radius: 10px 10px 0 0;
+  }
+  .retired-image img {
+    border-radius: 0 0 10px 10px;
+  }  
 }
 
 
@@ -523,7 +619,8 @@ body {
 
 
 
-/* I have no idea how to recreate the review section field, or how to place the decorative paws.*/
+
+
 .reviews-section {
   padding-top: 16px;
   padding-bottom: 16px;
@@ -575,7 +672,7 @@ body {
 
 
 
-/* similar to the mission section on the home page I can't seem to figure out how to make the border radius happen for both the large and small viewports. The images for grooming and boarding sections don't scale well between the different screen sizes. */
+
 .grooming-section {
   border-radius: 10px;
 }
@@ -586,6 +683,7 @@ body {
   flex-direction: column;
   justify-content: center;
   padding: 20px;
+  border-radius: 10px 0 0 10px;
 }
 
 .grooming-content h2 {
@@ -603,8 +701,19 @@ body {
 .grooming-image img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
+  border-radius: 0 10px 10px 0;
 }
+
+@media screen and (max-width: 992px) {
+  .grooming-content {
+    border-radius: 10px 10px 0 0;
+  }
+  .grooming-image img {
+    border-radius: 0 0 10px 10px;
+  }  
+}
+
 
 
 
@@ -624,6 +733,7 @@ body {
   flex-direction: column;
   justify-content: center;
   padding: 20px;
+  border-radius: 0 10px 10px 0; 
 }
 
 .boarding-content h2 {
@@ -643,13 +753,26 @@ body {
   display: block;
   width: 100%;
   height: auto;
+  border-radius: 10px 0 0 10px;
+}
+
+@media screen and (max-width: 992px) {
+  .boarding-content {
+    border-radius: 0 0 10px 10px;
+  }
+  .boarding-image img {
+    border-radius: 10px 10px 0 0;
+  }  
 }
 
 
 
 
 
-/* How do i have the social media icons appear on the left of the footer at the smaller view ports? */
+
+
+
+
 
 .footer {
   background-color: var(--olive);
@@ -661,3 +784,12 @@ body {
   color: var(--text-light);
   text-decoration: none;
 }
+
+
+
+
+
+
+
+
+

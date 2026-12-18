@@ -7,7 +7,10 @@
     <title>DSN1713 Final Assignment</title>
           
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-            
+          
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
     <link rel="stylesheet" href="css/main.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,8 +24,8 @@
   <body>
 
     <header>
-      <nav class="navbar navbar-expand-lg">
-        <div class="container p-3">
+      <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+        <div class="container p-0">
           <a class="navbar-brand" href="index.html"><img src="icons/nav-logo.svg" alt="Fly Goldens logo" width="125" height="auto">
           </a>
 
@@ -32,8 +35,8 @@
           
           <div class="collapse navbar-collapse" id="navbarnav">
             <ul class="navbar-nav ms-auto">
-              <li class="nav-item"><a class="nav-link active" href="index.html" aria-label="Link to Home page">Home</a></li>
-              <li class="nav-item"><a class="nav-link" href="dogs.html" aria-label="Link to Dogs page">Dogs</a></li>  
+              <li class="nav-item"><a class="nav-link" href="index.html" aria-label="Link to Home page">Home</a></li>
+              <li class="nav-item"><a class="nav-link active" href="dogs.html" aria-label="Link to Dogs page">Dogs</a></li>  
               <li class="nav-item"><a class="nav-link" href="services.html" aria-label="Link to Services page">Services</a></li>
             </ul>
           </div>    
@@ -43,15 +46,15 @@
 
     <main>
 
-      <section class="hero">
-        <div class="container-fluid p-0">
+      <section class="hero dogs">
+        <div class="container-fluid container p-0">
           <div class="row g-0">
-            <div class="col-12">
+            <div class="d-flex align-items-center col-12">
               <div class="hero-content">
                 <h1 class="hero-header">OUR DOGS</h1>
                 <p class="hero-text">We are currently reserving puppies for Summer 2027</p>
                 <div>
-                  <button type="button" class="btn">Learn More</button>
+                  <button type="button" class="btn animate__animated animate__zoomInLeft">Learn More</button>
                 </div>
               </div>
               <img src="images/dogs_hero_1920.webp" class="hero-image" alt="Dogs page hero image of golden retriever puppies">
@@ -64,7 +67,7 @@
       <section class="dogs-section container my-4">
         <div class="row g-3">
           
-          <div class="col-12 col-md-6">
+          <div class="col-12 col-md-6 d-flex">
             <div class="dog-card male-card">
               
               <div class="dog-card-header">
@@ -86,7 +89,7 @@
             </div>
           </div>
           
-          <div class="col-12 col-md-6">
+          <div class="col-12 col-md-6 d-flex">
             <div class="dog-card female-card">
               
               <div class="dog-card-header">
@@ -115,7 +118,7 @@
           <div class="litters-content col-12 col-md-6">
             <h2>Current and Upcoming Litters</h2>
             <p>At Fly Goldens, we are passionate about breeding happy and healthy Fly Golden puppies. We take pride in providing our puppies with the best care and attention, and we ensure that they are well socialized from an early age. Our breeding program focuses on producing puppies with excellent temperament, conformation, and health, ensuring that they will make the perfect addition to any family. We offer a health guarantee with all of our puppies and are here to provide ongoing support to our puppy owners.</p>
-            <a href="#" class="btn" aria-label="Button spells Adopt. Click here to begin ownership adoption process">Adopt</a>
+            <a href="#" class="btn btn-litters" aria-label="Button spells Adopt. Click here to begin ownership adoption process">Adopt</a>
           </div>
           <div class="litters-image col-12 col-md-6">
             <img src="images/dogs_cul.webp" alt="Dogs page Current and Upcoming Litters section image of golden retriever puppies"></a>
@@ -163,7 +166,7 @@
             </div>
           </div>    
           <div class="col-12 col-md-6">
-            <div class="d-flex justify-content-end gap-3">
+            <div class="d-flex justify-content-md-end justify-content-sm-start gap-3">
               <a href="#" aria-label="Facebook"><img src="icons/footer-fb-icon.svg" width="32" alt="Facebook"></a>
               <a href="#" aria-label="TikTok"><img src="icons/footer-tt-icon.svg" width="32" alt="TikTok"></a>
               <a href="#" aria-label="Instagram"><img src="icons/footer-ig-icon.svg" width="32" alt="Instagram"></a>
@@ -175,6 +178,14 @@
     </footer>
       
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  
+  <script>
+  AOS.init();
+  </script>
 
   </body>
 </html>
